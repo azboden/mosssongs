@@ -58,6 +58,8 @@ p { text-wrap: pretty; }
 }
 .nav-brand:hover { color: var(--ivory); }
 .nav-brand .clef { color: var(--gold); font-size: 1.6rem; line-height: 1; }
+.nav-logo { height: 52px; width: auto; mix-blend-mode: lighten; }
+@media (max-width: 560px) { .nav-logo { height: 40px; } }
 .nav-links { display: flex; gap: 2px; flex-wrap: wrap; justify-content: flex-end; }
 .nav-links a {
   color: #c9c4d6; text-decoration: none; font-size: 0.9rem; font-weight: 500;
