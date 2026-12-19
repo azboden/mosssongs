@@ -28,3 +28,17 @@ if (window.lucide) { lucide.createIcons(); }
           }
         });
       })();
+
+(function () {
+  var t = document.querySelector(".nav-toggle");
+  var l = document.getElementById("navLinks");
+  if (!t || !l) return;
+  function set(open) {
+    l.classList.toggle("open", open);
+    t.setAttribute("aria-expanded", open ? "true" : "false");
+    t.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  }
+  t.addEventListener("click", function () { set(!l.classList.contains("open")); });
+  l.addEventListener("click", function (e) { if (e.target.closest("a")) set(false); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") set(false); });
+})();
